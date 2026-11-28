@@ -8,24 +8,35 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[November 27, 2026](reports/2026-11-27.md)**
+**[November 28, 2026](reports/2026-11-28.md)**
 
-*Last updated: 2026-11-27 19:53 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-11-28 18:50 UTC · Generated daily at 6:05 AM EST*
 
 ```
-**Legible News — November 28, 2026**
+**November 28, 2026**
 
 **Armed conflicts and attacks**
-• Thomas Lubanga, convicted war criminal and former rebel leader, launches new offensive in eastern Democratic Republic of the Congo, reigniting conflict in Ituri province ([Le Monde](https://www.lemonde.fr/afrique/article/2026/11/27/en-rdc-thomas-lubanga-le-perpetuel-rebelle-de-nouveau-a-l-offensive_6815911_3212.html))
-• Israeli justice ministry officials call for corruption charges against Prime Minister Benjamin Netanyahu to be dropped, citing procedural flaws; decision rests with Attorney General ([The Guardian](https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges))
-• Newly declassified documents reveal CIA conducted more waterboarding sessions after 9/11 than previously acknowledged, spanning multiple detainees and locations ([The Guardian](https://www.theguardian.com/us-news/2026/nov/27/newly-released-documents-cia-waterboarding-9-11))
-• Global cybercrime network "The Com" linked to sextortion, swatting, and child exploitation across dozens of countries; law enforcement describes threat as "chilling" ([The Guardian](https://www.theguardian.com/technology/2026/nov/27/the-com-global-cybercrime-network-posing-chilling-threat-to-children))
-• UK Department for Work and Pensions suffers major "cyber incident" taking nearly all pension and benefits payment systems offline; no timeline for restoration given ([The Guardian](https://www.theguardian.com/politics/2026/nov/27/dwp-cyber-incident-pensions-benefits-systems-offline))
-• Hackers breach US Air Force's flagship cloud computing platform (Cloud One), potentially accessing unclassified but sensitive operational data ([The Guardian](https://www.theguardian.com/technology/2026/nov/27/hackers-breach-us-air-force-cloud-computing))
-• UN Special Rapporteur Francesca Albanese detained at San José airport and denied entry to Costa Rica; no official reason provided by authorities ([ABC News](https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778))
-• National homage for victims of 2024 racist attacks in Trappes and La Verrière to be held December 4 at Les Invalides, Paris ([Le Monde](https://www.lemonde.fr/politique/article/2026/11/27/un-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-et-de-la-verriere-aura-lieu-le-4-decembre-aux-invalides-a-paris_6815903_823448.html))
+• Ukraine war: Adolescents train in trenches in a forest near Kyiv as conflict continues, per Le Monde report from the front lines ([Le Monde](https://www.lemonde.fr/international/article/2026/11/28/guerre-en-ukraine-dans-les-tranchees-d-une-foret-de-la-banlieue-de-kiev-des-adolescents-s-entrainent-a-la-guerre_6816126_3210.html))
+• Personal account: Former football teammate's name appears among Russia's war dead in Ukraine, highlighting human cost ([Guardian](https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine))
+• International tribunal rejects Argentina's attempt to block oil drilling off Falkland Islands, upholding UK licensing ([Guardian](https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal))
+• UK Department for Work and Pensions confirms cyber-attack on its systems, disrupting benefits and pension services ([Guardian](https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services))
 
-**Disasters and accidents
+**Disasters and accidents**
+• Magnitude 5 earthquake strikes Los Angeles area, shaking Southern California ([Guardian](https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake))
+• Australia's east coast deluged by severe storms causing flash flooding and damaging winds across NSW and Victoria ([Guardian](https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria))
+• Police watchdog investigates after 21-year-old woman dies in car crash during police pursuit in Staffordshire, UK ([Guardian](https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit))
+• Macy's Thanksgiving Day Parade proceeds in New York after first-ever weather postponement; storms clear for rescheduled event ([Guardian](https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york))
+• EPA finds no elevated lead levels in drinking water following fatal fertilizer plant explosion in Iowa ([Guardian](https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa))
+
+**Politics and elections**
+• Taiwan's ruling Democratic Progressive Party secures best electoral result in a decade, hailed as "victory for democracy" amid China tensions ([Guardian](https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china))
+• Victorian state election: Coalition wins majority government as Labor suffers historic defeat; incoming premier Jess Wilson vows to "bring back hope" ([Guardian](https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results); [Guardian live](https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb))
+• Canadian parliament receives petition campaign to oust US Ambassador Pete Hoekstra, calling him "abusive and insulting to Canadians" ([Guardian](https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition))
+• Spain heads to snap legislative elections as Prime Minister Pedro Sánchez makes high-stakes gamble to strengthen mandate ([Le Monde](https://www.lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html))
+
+**Law and crime**
+• UK counter-terrorism police monitoring far-right group posing as licensed security guards, raising concerns about infiltration ([Guardian](https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk))
+• Police make 33 arrests in Southampton as part
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
