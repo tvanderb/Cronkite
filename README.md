@@ -8,12 +8,45 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[December 4, 2026](reports/2026-12-04.md)**
+**[December 5, 2026](reports/2026-12-05.md)**
 
-*Last updated: 2026-12-04 19:41 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-05 19:12 UTC · Generated daily at 6:05 AM EST*
 
 ```
+**December 5, 2026**
 
+**Conflict & Security**
+• Russian drones strike civilians gathering around a Christmas tree in Zaporizhzhia, Ukraine, killing and injuring an unknown number; Ukrainian officials condemn the attack as a deliberate targeting of civilians ([The Guardian](https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia))
+• Kharkiv residents face daily cleanup of shattered glass and debris as Russian glide bomb attacks intensify; city officials describe the clear-up as a “daily toil” amid ongoing bombardment ([The Guardian](https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience))
+• Ukrainian intelligence agents on the front lines use real-time tracking to predict Russian bomb strikes, saving soldiers’ lives; officers say they “almost always know where Russian bombs will fall” ([Le Monde](https://www.lemonde.fr/international/article/2026/12/05/sur-le-front-ukrainien-des-agentes-du-renseignement-sauvent-des-soldats-nous-savons-presque-toujours-ou-les-bombes-russes-vont-tomber_6818569_3210.html))
+• Drone bombing video reveals evolution of criminal warfare in Mexico; footage shows a cartel drone dropping explosives on rivals, marking a tactical shift in organized crime ([ABC News](https://abcnews.com/International/wireStory/video-drone-bombing-offers-glimpse-modern-criminal-warfare-138683468))
+• MI6 chief Richard Moore warns of “catastrophic risks” from AI-enabled cognitive warfare by Russia; calls for international guardrails on military AI development ([The Guardian](https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning))
+• Pakistani militants seize hostages at a major mining project in Balochistan, threatening China-Pakistan Economic Corridor investments; security forces surround the site ([Le Monde](https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html))
+• New York City chef dies after being beaten by a group of youths in a subway station; police investigate as homicide, reigniting debate over transit safety ([The Guardian](https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack))
+• New York rapper critically wounded in neck shooting at Brooklyn barbershop; investigation ongoing, no arrests reported ([Vice News](https://www.vice.com/en/article/new-york-rapper-in-critical-condition-after-being-shot-in-the-neck-at-brooklyn-barbershop/))
+• French tugboat operators extend strike at major ports, halting vessel movements; “nothing comes in, nothing goes out,” union leaders say, demanding wage increases tied to inflation ([Le Monde](https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html))
+
+**Politics**
+• Texas Democrat elected to state House declared ineligible to serve after court upholds financial felony convictions; seat will remain vacant until special election ([The Guardian](https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house))
+• Ohio officials certify Democrat’s state House victory after discovery of uncounted ballots in a recount; margin of victory narrows to 37 votes ([The Guardian](https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots))
+• Thousands march in London demanding AI regulation; protest organizers say movement is “unified across the political spectrum” as Parliament debates new AI safety bill ([The Guardian](https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation))
+• UK and South Africa sign ambitious cooperation framework at 14th Bilateral Forum, covering trade, climate, science, and defense; both nations call it a “new chapter” in relations ([GOV.UK](https://www.gov.uk/government/news/joint-statement-uk-and-south-africa-agree-ambitious-new-programme-of-cooperation-at-the-14th-session-of-the-uk-sa-bilateral-forum-26-november-2026))
+• President Trump renames a national forest and mountain peak after John Wayne after Wayne’s family declined an airport naming honor; Interior Department formalizes designations ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-05/trump-renames-forest-mountain-for-john-wayne-after-airport-snub))
+• Australian PM Anthony Albanese to visit Mar-a-Lago for first time as Trump relocates G20 dinner to his Florida resort; diplomatic agenda includes AUKUS and trade ([The Guardian](https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb))
+• UK clarifies post-Brexit youth mobility scheme terms for EU citizens aged 18–30; allows two-year work and study stays with reciprocal rights for British youth ([Le Monde](https://www.lemonde.fr/international/article/2026/12/05/le-royaume-uni-precise-les-conditions-pour-les-echanges-entre-jeunes-europeens-et-britanniques_6818534_3210.html))
+• Italian healthcare workers protest in Rome demanding €4 billion in additional funding; opposition leader Elly Schlein calls government austerity a “condemnation of dismantling” public health ([La Repubblica](https://www.repubblica.it/economia/2026/12/05/diretta/sanita_roma_protesta_risorse_riforme_5_dicembre-425774457/))
+• French Canon banquet in Vannes proceeds without incident as opposition protesters disperse “in the calm”; event honors military tradition amid domestic political tensions ([Le Monde](https://www.lemonde.fr/politique/article/2026/12/05/banquet-du-canon-francais-a-vannes-les-convives-ont-pu-participer-sans-encombre-a-l-evenement-la-manifestation-d-opposants-s-est-dispersee-dans-le-calme_6818585_823448.html))
+
+**Business**
+• FAA hires over 2,000 air traffic controllers after recruiting campaign targeting Gen Z video gamers; agency says initiative helped close a decades-long staffing shortage ([Fortune](https://fortune.com/article/facing-shortage-faa-hired-2000-air-traffic-controllers-campaign-recruiting-gen-z-video-gamers/))
+• US stocks tumble after OpenAI instructs staff to prioritize revenue generation; investors interpret shift as signal of slowing growth in generative AI sector ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-businessweek-daily-12-4-2026-video))
+• Nvidia board launches probe into CEO Jensen Huang’s personal trades and delays 10-Q filing; shares drop 6% in after-hours trading ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-04/balance-of-power-late-edition-12-4-2026-video))
+• Trump urges Nvidia to retain Huang amid board investigation; White House calls Huang “critical to national AI competitiveness” ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-04/balance-of-power-early-edition-12-4-2026-video))
+• Nvidia’s AI dominance faces growing political risks as US-China chip restrictions tighten and antitrust scrutiny increases in EU and US ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-ai-lead-faces-growing-political-risks-video))
+
+**Technology**
+• OpenAI tells staff to target revenue in internal memo, signaling pivot from pure research to commercialization; employees describe cultural shift as “startup mode” ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-04/businessweek-daily-openai-tells-staff-to-target-revenue-video))
+• MI6 chief warns AI-enabled cognitive warfare by Russia poses “catastrophic risks” to democracies; calls for international treaties on autonomous weapons and disinformation ([The Guardian](https://www.theguardian.com
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
