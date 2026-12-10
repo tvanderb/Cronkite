@@ -8,27 +8,38 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[December 8, 2026](reports/2026-12-08.md)**
+**[December 10, 2026](reports/2026-12-10.md)**
 
-*Last updated: 2026-12-08 22:18 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-10 01:25 UTC · Generated daily at 6:05 AM EST*
 
 ```
-**Legible News — December 8, 2026**
+**Legible News – Daily Report**  
+**December 10, 2026**
+
+---
 
 ### Armed conflicts and attacks
-• Houthi rebels launch drone strikes on Riyadh’s Al Faisaliah Tower and a power plant on Saudi Arabia’s Farasan Islands, escalating regional tensions. ([The Guardian](https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia))
-• Ukrainian President Volodymyr Zelenskyy urges the United States to maintain troop levels in Europe following reports of a potential Trump administration withdrawal. ([The Guardian](https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia))
-• Fourteen U.S. Navy sailors died by suicide during the Iran conflict, prompting scrutiny of military mental-health management. ([The Guardian](https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides))
-• Gangs destroy a historic hotel in Port-au-Prince; the manager weighs whether to rebuild amid Haiti’s deepening security crisis. ([ABC News](https://abcnews.com/International/wireStory/manager-famed-haiti-hotel-gangs-destroyed-ponders-future-138764341))
-• NYPD deploys 100 additional officers to patrol the subway system after the fatal stabbing of a chef; no hate-crime evidence found. ([The Guardian](https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence))
-• Woolworths refunds online customers after a second cyber-attack this month disrupts operations across Australia. ([The Guardian](https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month))
-• Decades of fires, leaks, power cuts and rodent infestations continue to delay the restoration of the Palace of Westminster. ([The Guardian](https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp))
+• Houthis strike Saudi Arabia’s Kingdom Tower in Riyadh, marking the latest escalation in Red Sea tensions ([Guardian](https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia))  
+• Iran orders shutdown of government offices and businesses to conserve fuel as the U.S.–Israel war strains energy supplies ([Guardian](https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies))  
+• Hundreds flee Haiti’s Carrefour crossroads as security forces intensify operations against gangs ([Guardian](https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour))  
+• Former Sudanese PM Abdalla Hamdok warns the world must act to prevent Sudan becoming a failed state “worse than Somalia” ([Guardian](https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees))  
+• Vietnam accelerates development of homegrown military drones to reduce dependence on foreign arms ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/vietnam-bets-on-homegrown-drones-to-cut-reliance-on-foreign-arms))  
+• Harvard administrator accused of acting as “propaganda” agent for Rwanda-backed M23 rebels in DRC, per expert analysis ([Guardian](https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23))  
+• Israeli Knesset set to vote Thursday on confidence in new government led by Gadi Eisenkot ([Guardian](https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu); [Le Monde](https://www.lemonde.fr/international/article/2026/12/09/israel-la-knesset-se-reunira-jeudi-pour-un-vote-de-confiance-sur-la-formation-d-un-gouvernement-par-gadi-eisenkot_6819753_3210.html))  
+• Russian Defence Ministry says Putin has made “liberation of Donetsk” a top priority as Ukraine war grinds on ([Le Monde](https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-visite-de-volodymyr-zelensky-a-paris-initialement-prevue-demain-est-reportee_6818765_3210.html))  
+• NSW firefighter dies after deliberately crashing accelerant-filled car into Gold Coast apartment block in domestic-violence attack ([Guardian](https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb))  
+• Four men arrested near RAF Fairford cleared of all criminal wrongdoing ([Guardian](https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing))  
+• Venezuelan strike leader expresses shock after soldier’s Polymarket bets on Maduro’s ouster surface ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/maduro-strike-leader-in-shock-over-soldier-s-polymarket-bets))
+
+---
 
 ### Politics and elections
-• Far-right AfD politician Ulrich Siegmund elected premier of Saxony-Anhalt, the first far-right state leader in Germany since 1945. ([The Guardian](https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt), [NPR](https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party), [La Repubblica](https://www.repubblica.it/esteri/2026/12/08/news/sassonia-anhalt_voto_afd_siegmund_eletto_governatore-425779866/))
-• Alexandria Ocasio-Cortez gains endorsements from prominent Democrats for a potential 2028 Senate run in New York. ([The Guardian](https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates))
-• Israeli former chief of staff Gadi Eisenkot negotiates a coalition deal with an ultra-Orthodox party to secure a “Jewish majority” in the Knesset. ([The Guardian](https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel))
-• Canadian Prime Minister Mark Carney’s Liberals lose a Toronto seat in byelections, with climate policy cited as a key factor. ([The Guardian](https://www.theguard
+• U.S. House passes bipartisan bill banning stock trading by senior government officials, their spouses and dependents ([Guardian](https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials))  
+• House approves stopgap funding measure, averting a government shutdown before the holiday deadline ([Guardian](https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill))  
+• Canada unveils “North Star” foreign-policy framework aimed at reducing strategic reliance on the United States ([Guardian](https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us))  
+• Malaysia’s youth voters reshape political landscape as rival parties scramble for their support ahead of elections ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/malaysia-young-voters-reshape-politics-as-rival-parties-fight-for-their-support))  
+• New Zealand High Court rules government’s net-zero emissions plan “vague” and unlawful, ordering a rewrite ([Guardian](https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz))  
+• German Chancellor Friedrich Merz furiously denies allegations that CDU rebels helped the far-right AfD seize power in Saxony-Anhalt ([Guardian](https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt); [Le Monde](https://www.lemonde.fr/international/article/2026/12/09/violemment-attaque-le-ch
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
