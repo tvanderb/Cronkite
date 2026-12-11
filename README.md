@@ -8,38 +8,18 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[December 10, 2026](reports/2026-12-10.md)**
+**[December 11, 2026](reports/2026-12-11.md)**
 
-*Last updated: 2026-12-10 01:25 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-11 04:18 UTC · Generated daily at 6:05 AM EST*
 
 ```
-**Legible News – Daily Report**  
-**December 10, 2026**
+**December 11, 2026**
 
----
-
-### Armed conflicts and attacks
-• Houthis strike Saudi Arabia’s Kingdom Tower in Riyadh, marking the latest escalation in Red Sea tensions ([Guardian](https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia))  
-• Iran orders shutdown of government offices and businesses to conserve fuel as the U.S.–Israel war strains energy supplies ([Guardian](https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies))  
-• Hundreds flee Haiti’s Carrefour crossroads as security forces intensify operations against gangs ([Guardian](https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour))  
-• Former Sudanese PM Abdalla Hamdok warns the world must act to prevent Sudan becoming a failed state “worse than Somalia” ([Guardian](https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees))  
-• Vietnam accelerates development of homegrown military drones to reduce dependence on foreign arms ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/vietnam-bets-on-homegrown-drones-to-cut-reliance-on-foreign-arms))  
-• Harvard administrator accused of acting as “propaganda” agent for Rwanda-backed M23 rebels in DRC, per expert analysis ([Guardian](https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23))  
-• Israeli Knesset set to vote Thursday on confidence in new government led by Gadi Eisenkot ([Guardian](https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu); [Le Monde](https://www.lemonde.fr/international/article/2026/12/09/israel-la-knesset-se-reunira-jeudi-pour-un-vote-de-confiance-sur-la-formation-d-un-gouvernement-par-gadi-eisenkot_6819753_3210.html))  
-• Russian Defence Ministry says Putin has made “liberation of Donetsk” a top priority as Ukraine war grinds on ([Le Monde](https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-visite-de-volodymyr-zelensky-a-paris-initialement-prevue-demain-est-reportee_6818765_3210.html))  
-• NSW firefighter dies after deliberately crashing accelerant-filled car into Gold Coast apartment block in domestic-violence attack ([Guardian](https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb))  
-• Four men arrested near RAF Fairford cleared of all criminal wrongdoing ([Guardian](https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing))  
-• Venezuelan strike leader expresses shock after soldier’s Polymarket bets on Maduro’s ouster surface ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/maduro-strike-leader-in-shock-over-soldier-s-polymarket-bets))
-
----
-
-### Politics and elections
-• U.S. House passes bipartisan bill banning stock trading by senior government officials, their spouses and dependents ([Guardian](https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials))  
-• House approves stopgap funding measure, averting a government shutdown before the holiday deadline ([Guardian](https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill))  
-• Canada unveils “North Star” foreign-policy framework aimed at reducing strategic reliance on the United States ([Guardian](https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us))  
-• Malaysia’s youth voters reshape political landscape as rival parties scramble for their support ahead of elections ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/malaysia-young-voters-reshape-politics-as-rival-parties-fight-for-their-support))  
-• New Zealand High Court rules government’s net-zero emissions plan “vague” and unlawful, ordering a rewrite ([Guardian](https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz))  
-• German Chancellor Friedrich Merz furiously denies allegations that CDU rebels helped the far-right AfD seize power in Saxony-Anhalt ([Guardian](https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt); [Le Monde](https://www.lemonde.fr/international/article/2026/12/09/violemment-attaque-le-ch
+**Armed conflicts and attacks**
+• U.S. House passes fourth war powers resolution directing President Trump to withdraw U.S. forces from Iran conflict ([Guardian](https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution), [Guardian Live](https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates))
+• Australian Prime Minister to address nation as cyber-attacks spread to government systems ([Guardian](https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates))
+• Saudi Crown Prince Mohammed bin Salman cancels G20 plans amid escalating conflict with Houthi rebels in Yemen ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-11/saudi-crown-prince-cancels-g20-plans-amid-strife-with-houthis))
+• Gadi Eisenkot sworn in as Israel's 15th Prime Minister, ending Benjamin Netanyahu's tenure after Knesset vote ([Guardian](https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/how-eisenkot-beat-the-odds-to-end-netanyahu-s-grip-on-israel), [Le Monde](https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
