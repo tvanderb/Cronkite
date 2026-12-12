@@ -8,18 +8,21 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[December 11, 2026](reports/2026-12-11.md)**
+**[December 12, 2026](reports/2026-12-12.md)**
 
-*Last updated: 2026-12-11 04:18 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-12 04:04 UTC · Generated daily at 6:05 AM EST*
 
 ```
-**December 11, 2026**
+**Legible News – Daily Briefing**  
+**December 12, 2026**
 
-**Armed conflicts and attacks**
-• U.S. House passes fourth war powers resolution directing President Trump to withdraw U.S. forces from Iran conflict ([Guardian](https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution), [Guardian Live](https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates))
-• Australian Prime Minister to address nation as cyber-attacks spread to government systems ([Guardian](https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates))
-• Saudi Crown Prince Mohammed bin Salman cancels G20 plans amid escalating conflict with Houthi rebels in Yemen ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-11/saudi-crown-prince-cancels-g20-plans-amid-strife-with-houthis))
-• Gadi Eisenkot sworn in as Israel's 15th Prime Minister, ending Benjamin Netanyahu's tenure after Knesset vote ([Guardian](https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/how-eisenkot-beat-the-odds-to-end-netanyahu-s-grip-on-israel), [Le Monde](https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas
+---
+
+### Armed conflicts and attacks
+• **Russian strikes on Zaporizhzhia kill 25; Ukrainian general killed in Kyiv car bombing** – Russian airstrikes hit a bus convoy in Zaporizhzhia, killing at least 25 civilians. In Kyiv, a senior Ukrainian general died in a suspected car bombing. ([Guardian](https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates), [Guardian](https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine))
+• **Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as prime minister; Israeli ambassador to U.S. resigns** – Hours after Eisenkot took office, Israeli strikes killed 10 Palestinians in Gaza. Ambassador to the U.S. resigned following the leadership change. ([Guardian](https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm), [Le Monde](https://www.lemonde.fr/international/article/2026/12/12/l-ambassadeur-d-israel-aux-etats-unis-demissionne-apres-l-arrivee-du-nouveau-premier-ministre-gadi-eisenkot_6820906_3210.html))
+• **One dead, one injured in targeted attack on Milwaukee Islamic center** – A shooter opened fire at the Islamic Society of Milwaukee, killing one person and wounding another; police are investigating as a hate crime. ([Guardian](https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center), [Le Monde](https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html))
+• **BAE Systems wins £3.9bn RAF contract weeks after announcing job cuts** – The defence giant secured a major
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
