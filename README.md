@@ -8,21 +8,65 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[December 12, 2026](reports/2026-12-12.md)**
+**[December 13, 2026](reports/2026-12-13.md)**
 
-*Last updated: 2026-12-12 04:04 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-13 02:44 UTC · Generated daily at 6:05 AM EST*
 
 ```
-**Legible News – Daily Briefing**  
-**December 12, 2026**
+**December 13, 2026**
 
----
+**Armed conflicts and attacks**
+• Israeli airstrikes kill at least 10 in Gaza on Gadi Eisenkot’s first day as prime minister; a pregnant woman killed and her baby saved by emergency C-section in a separate strike on displacement tents (The Guardian, La Repubblica)
+• Russian deserters describe “horror of Putin’s war,” testifying that over 100 soldiers died in their arms during combat in Ukraine (Le Monde)
+• Trump raises voice at Zelenskyy in tense phone call, urging Ukrainian leader to travel to Moscow for peace talks, per Financial Times reporting (The Guardian)
+• UK pledges continued support for Syria at UN Security Council, vowing to work with international partners for a “stable, prosperous and peaceful future” (GOV.UK)
+• Two security guards killed, one critically wounded, in shooting at Milwaukee’s Da’wah Center mosque; suspect in custody (The Guardian)
 
-### Armed conflicts and attacks
-• **Russian strikes on Zaporizhzhia kill 25; Ukrainian general killed in Kyiv car bombing** – Russian airstrikes hit a bus convoy in Zaporizhzhia, killing at least 25 civilians. In Kyiv, a senior Ukrainian general died in a suspected car bombing. ([Guardian](https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates), [Guardian](https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine))
-• **Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as prime minister; Israeli ambassador to U.S. resigns** – Hours after Eisenkot took office, Israeli strikes killed 10 Palestinians in Gaza. Ambassador to the U.S. resigned following the leadership change. ([Guardian](https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm), [Le Monde](https://www.lemonde.fr/international/article/2026/12/12/l-ambassadeur-d-israel-aux-etats-unis-demissionne-apres-l-arrivee-du-nouveau-premier-ministre-gadi-eisenkot_6820906_3210.html))
-• **One dead, one injured in targeted attack on Milwaukee Islamic center** – A shooter opened fire at the Islamic Society of Milwaukee, killing one person and wounding another; police are investigating as a hate crime. ([Guardian](https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center), [Le Monde](https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html))
-• **BAE Systems wins £3.9bn RAF contract weeks after announcing job cuts** – The defence giant secured a major
+**Disasters and accidents**
+• Back-to-back heatwaves across Australia prompt “dangerous and life-threatening” warnings from meteorologists, with temperatures exceeding 45°C in multiple states (The Guardian)
+• Massive explosions at a Serbian explosives factory near Belgrade kill 11, injure 1,770, and shatter windows across the industrial zone (The Guardian, Le Monde)
+• Two dead and three critical after suspected drug overdoses at Sydney’s Epik dance music festival, where a pill-testing program was operating (The Guardian)
+• Peru has lost nearly 60% of its glacier surface area over 62 years due to climate change, environment ministry reports (Le Monde)
+• Measles outbreak spreads through US Amish communities, fueled by low vaccination rates and anti-vaccine sentiment (Le Monde)
+
+**Politics and elections**
+• Belgian Prime Minister Alexander De Croo resigns after coalition fails to agree on cost-cutting budget, triggering political crisis (The Guardian)
+• UK Prime Minister Andy Burnham pledges youth clubs, libraries, and green spaces for deprived English towns in major domestic policy speech (The Guardian)
+• Burnham attends G20 summit in Miami, seeking Trump backing for major debt-relief deal for poorer nations (The Guardian, The Guardian)
+• Catalan separatist leader Carles Puigdemont returns to Spain after nine years in exile, faces arrest warrant and uncertain legal future (The Guardian, Le Monde)
+• German protesters by the tens of thousands demonstrate against AfD’s entry into government in Saxony-Anhalt (Le Monde)
+• French Ecologists party awaits results of internal consultation on whether to endorse Jean-Luc Mélenchon for 2027 presidential race (Le Monde)
+• French economy minister Roland Lescure announces state and operators will shoulder “more than half” of €4B additional budget effort for 2027 (Le Monde)
+• Israeli ultra-Orthodox party condemns Foreign Minister Yair Lapid for working during Shabbat, escalating coalition tensions (Le Monde)
+• Macron inaugurates Guadeloupe’s new university hospital, announces mid-January meeting on drinking water crisis in French Antilles (Le Monde)
+• JD Vance warns US CEOs that growing economic inequality could lead to socialism, urges AI-driven worker benefits (The Guardian)
+• Steven Rattner outlines limited legislative path for new Democratic Congress before 2028 elections (Bloomberg)
+
+**Law and crime**
+• Man arrested in south London on suspicion of attempting to kidnap a three-year-old girl (The Guardian)
+• Court denies Boston Marathon bomber Dzhokhar Tsarnaev’s request to retroactively remove two jurors from his trial (The Guardian)
+• Italian sociologist Iavarone links youth knife violence to parental disengagement: “We speak to our children 20 minutes a week” (La Repubblica)
+
+**Business and economy**
+• Woolworths warns of pre-Christmas produce “gaps” as cyber-attack fallout continues to disrupt supply chains (The Guardian)
+• Meta refuses to strike news-media bargaining deals with Australian publishers, dealing blow to Labor’s journalism-support plan (The Guardian)
+• Canada and India sign “historic” free-trade agreement after years of negotiations (Le Monde)
+• UK nuclear research agency suspends operations following cybersecurity breach (The Guardian)
+• French health, labor, and economy ministries targeted by cyberattacks; no data stolen, officials say (Le Monde)
+• Principal Financial Group 401(k) outage leaves customers unable to access accounts for days (CNBC)
+• Engineer uses AI agent to run Hinge dating profile for 48 hours, secures 49 matches before two women detect the bot (Business Insider)
+
+**Science and technology**
+• Delphi study develops strategies for sustainable use of interventions for people with profound intellectual and multiple disabilities (PLOS One)
+• Testing of Switch 2 screen protectors identifies top glass options for glossy and matte displays (The Verge)
+
+**Health and environment**
+• Gérard Filoche, historic figure of the French Socialist Party’s left wing, dies at 80 (Le Monde)
+• Jean-Christophe Mitterrand, former African affairs adviser and eldest son of François Mitterrand, dies at 79 (Le Monde)
+
+**International relations**
+• World leaders gather in Miami for G20 summit hosted by embattled President Trump (The Guardian)
+• UK seeks Trump administration support for major sovereign-debt restructuring for low-income countries (The Guardian)
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
