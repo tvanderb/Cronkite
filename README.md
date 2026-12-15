@@ -8,85 +8,70 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[December 14, 2026](reports/2026-12-14.md)**
+**[December 15, 2026](reports/2026-12-15.md)**
 
-*Last updated: 2026-12-14 02:25 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-15 08:30 UTC · Generated daily at 6:05 AM EST*
 
 ```
-**Legible News — December 14, 2026**
+**Legible News – Daily Report**  
+**15 December 2026**
 
 ---
 
 ### Armed conflicts and attacks
-• **Trump signals possible veto of defense bill over Iran provisions** — President-elect Donald Trump threatened to veto the annual National Defense Authorization Act unless Congress removes language restricting military action against Iran, setting up a potential showdown with lawmakers. ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/trump-signals-possible-veto-of-key-defense-bill-over-iran-limits))
-
-• **Colombia: Six soldiers killed in drone attack** — Explosive-laden drones struck a military unit in Colombia, killing six soldiers in the latest escalation of violence by armed groups. ([Le Monde](https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html))
-
-• **One dead in Indiana mall shooting** — A shooting at a Bloomington, Indiana mall left one person dead; the suspect remains at large. ([The Guardian](https://www.theguardian.com/us-news/2026/dec/13/bloomington-indiana-shooting-report-mall-police))
-
-• **Two dead, three critical after Sydney music festival** — Two attendees died and three were hospitalized in critical condition at the Epik dance festival, where pill-testing services were available. ([The Guardian](https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney))
-
-• **Burnham seeks to confront Putin at G20** — UK Prime Minister Andy Burnham said he will press Vladimir Putin on Ukraine at the G20 summit in Miami, risking a diplomatic clash with Trump. ([The Guardian](https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-13/burnham-will-confront-putin-at-g20-and-risk-showdown-with-trump))
-
-• **Eisenkot government shifts tone on Gaza** — Israel’s government acknowledged the “human tragedy” in Gaza, signaling a diplomatic pivot amid international pressure. ([Le Monde](https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html))
-
-• **Far-right march in Nîmes after murder** — Hundreds joined an unauthorized far-right demonstration in Nîmes, France, following the killing of a young man, raising tensions. ([Le Monde](https://www.lemonde.fr/societe/article/2026/12/13/meurtre-de-valentin-a-nimes-une-marche-non-autorisee-a-l-appel-de-plusieurs-groupes-d-ultradroite-rassemble-plusieurs-centaines-de-personnes_6821407_3224.html))
-
-• **Bondi attack anniversary marked** — One year after the Bondi Junction stabbing rampage, PM Albanese defended his G20 attendance while five NSW officers received bravery awards. ([The Guardian](https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb))
+• **Putin faces unified European pushback at G20 over Ukraine war**; European leaders present united bloc supporting Ukraine while Russian president defends invasion. ([Le Monde](https://www.lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/putin-s-defense-of-war-on-ukraine-sparks-heated-pushback-at-g20))
+• **Major prisoner exchange between Ukraine and Russia to begin Tuesday in Belarus**, Belarusian state agency announces. ([Le Monde](https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-des-bombardements-sur-zaporijia-font-au-moins-neuf-blesses_6821338_3210.html))
+• **UK unveils new defence plans to protect Britain and NATO from potential Russian attack**, Defence Chief confirms. ([Guardian](https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says))
+• **Gunmen kill at least 13 people in guerrilla-controlled region of Colombia** (Cauca department). ([Guardian](https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla))
+• **Israel’s new government approves official inquiry into 7 October 2023 Hamas attacks**. ([Guardian](https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks))
+• **Iran arrests prominent militant hijab advocate in crackdown on perceived extremists**. ([Guardian](https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists))
+• **ICE officers in San Francisco Bay Area allege arrests were approved via heart emojis rather than warrants**, internal messages show. ([Guardian](https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants))
+• **Turkey secures F-35 fighter jet pledge from Trump at G20**, reversing previous US expulsion from programme. ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-15/turkey-wins-f-35-pledge-from-trump-video))
+• **Survivors struggle to access aid as sexual violence surges in eastern DRC**, doctors and NGOs report. ([Guardian](https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report))
+• **Kenyan politicians hiring violent gangs via TikTok to intimidate rivals**, investigation reveals. ([Guardian](https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services))
 
 ---
 
 ### Disasters and accidents
-• **Serbia mourns 14 dead in explosives factory blast** — An explosion at the Prva Iskra plant in Baric killed 14; the country began three days of national mourning as investigators search for causes. ([The Guardian](https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory), [Le Monde](https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html))
-
-• **Woolworths takes $180M hit from cyber-attack** — The Australian supermarket giant warned of further losses and pre-Christmas produce gaps after a cyber-incident disrupted operations. ([The Guardian](https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses))
+• **Magnitude 6.2 earthquake kills at least 62 in Gansu, China**; rescuers race against sub-zero temperatures to find survivors. ([Guardian](https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures))
+• **Residents return to devastated homes near Belgrade after deadly explosives factory blasts** killed several and injured dozens. ([Guardian](https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return))
+• **Cyber-attacks disrupt NSW police website, TAFE systems and Legal Aid in Australia** as hacking crisis continues. ([Guardian](https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs))
 
 ---
 
 ### Politics and elections
-• **UK and Denmark explore youth mobility scheme** — Britain and Denmark are negotiating a bilateral youth visa program to circumvent the UK’s exclusion from the EU’s post-Brexit youth mobility deal. ([The Guardian](https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal))
-
-• **David Lisnard emerges as Le Pen challenger** — The hardline libertarian mayor of Cannes is positioning himself as a right-wing rival to Marine Le Pen ahead of France’s 2027 presidential election. ([The Guardian](https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen))
-
-• **French ecologists ally with Mélenchon, fear dilution** — Green parties backed Jean-Luc Mélenchon’s 2027 bid but worry their identity will be absorbed by his La France Insoumise movement. ([Le Monde](https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html))
-
-• **Burnham rules out Netflix tax for BBC** — The UK PM rejected a “top-up” tax on streaming services to fund the broadcaster, citing cost-of-living concerns. ([The Guardian](https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc))
-
-• **Burnham rejects Scottish social care model for England** — The PM dismissed adopting Scotland’s free personal care system, favoring a different reform path. ([The Guardian](https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system))
-
-• **Burnham met Man City executives on football regulator** — A 2023 meeting between the then-mayor and Manchester City officials discussed the proposed independent football regulator. ([The Guardian](https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting))
-
-• **G20 summit at Trump golf resort; Putin absent** — The Miami gathering at Trump National Doral will not include the Russian president, per White House confirmation. ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance))
-
-• **EU leaders meet Xi Jinping at G20** — Von der Leyen and Costa held talks with China’s president on trade, Ukraine, and overcapacity concerns. ([EU Commission](https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818))
-
-• **UK reaffirms support for Syria at UN** — Britain pledged continued cooperation with Syria and international partners for a stable, peaceful future. ([GOV.UK](https://www.gov.uk/government/speeches/the-united-kingdom-will-continue-working-with-syria-and-international-partners-to-help-secure-a-stable-prosperous-and-peaceful-future-for-all-syrians-))
-
-• **Paris police ban lycée protests near 16 schools** — Authorities prohibited demonstrations around selected high schools ahead of planned student mobilizations. ([Le Monde](https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html))
-
-• **Burnham thanks armed forces ahead of Christmas** — The PM acknowledged service members and families in a seasonal message. ([GOV.UK](https://www.gov.uk/government/news/prime-minister-andy-burnham-thanks-armed-forces-personnel-and-families-for-their-sacrifices-to-protect-the-nation-ahead-of-christmas))
-
----
-
-### Law and crime
-• **NACC finds “serious corrupt conduct” by aged-care chief** — Australia’s anti-corruption watchdog ruled the head of the Aged Care Quality and Safety Commission improperly awarded a $77,000 contract to a friend. ([The Guardian](https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb))
-
-• **Woman killed by off-duty Border Patrol officer in San Francisco** — The victim, a paraeducator and mother, was shot; the officer has been placed on leave pending investigation. ([The Guardian](https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco))
-
-• **Nun launches clothing brand after accusing bishop of rape** — An Indian nun who alleged sexual assault by a bishop started “Stand By Me” to support survivors. ([NPR](https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing))
-
-• **Riaumont abuse scandal: “half-century of violence” against children** — A French judicial inquiry revealed systemic abuse at the Catholic institution spanning decades, with victims denied recourse. ([Le Monde](https://www.lemonde.fr/societe/article/2026/12/13/affaire-riaumont-l-ombre-d-un-demi-siecle-de-violences-sur-des-enfants-sans-recours-rejetes-de-tous_6821418_3224.html))
+• **Trump hosts world leaders at Mar-a-Lago for G20 summit**; tells dinner guests “some of you I like, others I don’t respect at all.” ([La Repubblica](https://www.repubblica.it/esteri/2026/12/15/news/g20_trump_cena_mar-a-lago_bocelli_meloni-425795956/), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-15/trump-elevates-xi-at-g20-summit-video))
+• **Trump elevates Xi Jinping at G20**, signalling warmer US-China tone. ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-15/trump-elevates-xi-at-g20-summit-video))
+• **US and Vietnam reach trade deal cutting tariffs on American goods**, but key tariff rate left unresolved. ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods))
+• **Saxony-Anhalt’s far-right state government moves to exit German public broadcaster** (MDR), escalating media freedom dispute. ([Guardian](https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster))
+• **UK to oppose UAE candidate Lana Nusseibeh for UN Secretary-General**, Burnham government cites human rights concerns. ([Guardian](https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general))
+• **Morocco appoints first ambassador to Israel**, deepening normalisation ties. ([Guardian](https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador))
+• **European Central Bank unveils redesigned euro banknotes featuring storks and kingfishers** to highlight European wildlife. ([Guardian](https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes))
+• **Von der Leyen addresses G20 Session I on growth and deregulation**, urges global trade reform. ([EU Commission](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830))
+• **Euronext CEO warns of French political risks ahead of 2027 elections**. ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-15/euronext-ceo-on-french-risks-2027-elections-video))
+• **French parliament opens consultation on 2027 presidential election dates**; Le Pen campaigns in Réunion, Mélenchon in Guadeloupe. ([Le Monde](https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html))
+• **UK MPs warn British defence is critically weakened**, “not ready for war now nor in a thousand days.” ([Le Monde](https://www.lemonde.fr/international/article/2026/12/15/au-royaume-uni-face-a-la-menace-russe-l-appel-aux-armes-d-une-defense-britannique-affaiblie_6821788_3210.html))
+• **Algeria multiplies extradition requests to France** as judicial dialogue tentatively resumes. ([Le Monde](https://www.lemonde.fr/international/article/2026/12/15/l-algerie-multiplie-les-demandes-d-extradition-a-la-france-alors-que-le-dialogue-judiciaire-reprend-timidement_6821779_3210.html))
+• **French high school protests multiply**; disciplinary councils spark controversy over “pressure tactics” vs firmness. ([Le Monde](https://www.lemonde.fr/societe/article/2026/12/15/mouvement-lyceen-coups-de-pression-ou-fermete-les-conseils-de-discipline-se-multiplient-et-suscitent-la-controverse_6821775_3224.html))
+• **NSW police retain sniffer dogs at festivals despite expert warnings they encourage harmful drug use**. ([Guardian](https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb))
+• **US Supreme Court decision on Ten Commandments in Texas schools** prompts condemnation from plaintiffs. ([Guardian](https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates))
 
 ---
 
 ### Business and economy
-• **Ex-Citadel trader turns $140K into $500K sales with “dry shampoo for clothes”** — Former quant trader’s startup WashWise hit half a million in revenue in four months with a waterless garment refresher. ([Fortune](https://fortune.com/2026/12/13/former-citadel-trader-washwise-dry-shampoo-for-clothes/))
+• **AstraZeneca agrees $11.2bn acquisition of US obesity drugmaker Rhythm Pharmaceuticals**. ([Guardian](https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals))
+• **UK wage growth grinds to halt and unemployment rises**, raising pressure on Bank of England rate decisions. ([Guardian](https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates))
+• **Burnham announces plan to embed AI across UK public services, NHS, councils and schools**. ([Guardian](https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology))
+• **Warren Buffett’s will sets aside millions for longtime employees**, detailing Berkshire Hathaway succession. ([Guardian](https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details))
+• **Staff at aviation body IATA seek inquiry into alleged bullying and poor working conditions**. ([Guardian](https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions))
+• **Sen. Johnson weighs Congress’s final-week agenda** including spending bills and nominations. ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-14/sen-johnson-weighs-congress-s-final-week-agenda-video))
+• **McHenry says Lutnick’s Cabinet future is an “open question”** amid confirmation concerns. ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-14/mchenry-lutnick-s-cabinet-future-is-an-open-question-video))
 
-• **Holiday shoppers undeterred by high prices** — Bloomberg analysis shows consumer resilience despite inflation, with spending driven by labor-market strength and savings buffers. ([Bloomberg](https://www.bloomberg.com/news/videos/2026-12-13/why-high-prices-aren-t-stopping-holiday-shoppers-video))
+---
 
-• **Principal 401(k) outage locks out customers for days** — Retirement-account holders unable to access balances; the firm cited technical issues and regulatory constraints. ([CNBC](https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html))
-
-• **French airlines challenge Paris airport expansion** — Carriers plan legal action against the government’s plan to expand Paris-region airports,
+### Law and crime
+• **Japan sentences remote ringleader of ‘tokuryū’ crime gang to death**; Yuki Watanabe directed operations from overseas. ([Guardian](https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death))
+• **Prosecutors seek
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
