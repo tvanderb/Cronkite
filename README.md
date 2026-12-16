@@ -10,25 +10,17 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 **[December 16, 2026](reports/2026-12-16.md)**
 
-*Last updated: 2026-12-16 05:00 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-16 20:15 UTC · Generated daily at 6:05 AM EST*
 
 ```
-**Daily News Report — December 16, 2026**
+**December 16, 2026**
 
----
-
-### Armed conflicts and attacks
-• G20 declaration omits mention of Ukraine war after controversy over Russian Foreign Minister Lavrov’s participation ([Guardian World](https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches))  
-• Nearly 300 killed in security operation against Haitian gangs in Carrefour; UN rights chief denounces killings as thousands flee ([Guardian World](https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour), [ABC News](https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099))  
-• Iran arrests militant hijab advocate in crackdown on perceived extremists ([Guardian World](https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists))  
-• Cyberattack leaves shelves empty and halts online shopping at Australia’s Woolworths grocery stores ([NPR World](https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store))  
-• New Zealanders advised to stockpile food, toilet paper, and cash amid wave of cyber-attacks ([Guardian World](https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks))  
-• NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza ([Guardian World](https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza))
-
----
-
-### Disasters and accidents
-• Two LaGuardia airport controllers fired for leaving work early on night of deadly Air Canada plane crash ([Guardian World](https://www.theguardian.com/us-news/2026
+**Armed conflicts and attacks**
+• Google agrees to pay $1 billion to settle FTC allegations that YouTube violated children's privacy laws (COPPA) and will give parents and schools an "off switch" for AI features in Gemini ([Fortune](https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/))
+• Israel approves expansion of settlements in the occupied West Bank, drawing international criticism ([The Guardian](https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government))
+• UK diplomats urge the UN to publish a report on the UAE's alleged role in the Sudan civil war ([The Guardian](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war))
+• Public inquiry reveals UK special forces carried out point-blank executions and killed children during Afghanistan operations ([The Guardian](https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far))
+• Israel "inadvertently" kills two UN peacekeepers in a strike in southern Syria ([The Guardian](https://www.theguardian.com/world
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
