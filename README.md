@@ -8,12 +8,17 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[December 18, 2026](reports/2026-12-18.md)**
+**[December 19, 2026](reports/2026-12-19.md)**
 
-*Last updated: 2026-12-18 16:46 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-19 15:50 UTC · Generated daily at 6:05 AM EST*
 
 ```
+**Legible News — December 19, 2026**
 
+**Armed conflicts and attacks**
+• French President Emmanuel Macron condemns continued Russian “escalation” in the Black Sea after attacks on merchant vessels, calling for de-escalation ([Le Monde](https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html))
+• Romanian authorities accuse Russian drones of striking Romanian ships in the Black Sea; Bucharest summons Russian ambassador ([La Repubblica](https://www.repubblica.it/esteri/2026/12/19/diretta/guerra_ucraina_russia_news_oggi-425809212/))
+• Russian military intelligence Unit 29155 (Center 16) shifts from espionage to sabotage operations against Western critical infrastructure, per Italian intelligence ([La Repubblica](https://www.repubblica.it/esteri/2026/12/19/news/cyberattacchi_mosca_contro_occidente_centro_16_passa_da_spionaggio_a_sabotaggio-4
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
