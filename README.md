@@ -8,36 +8,12 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[December 22, 2026](reports/2026-12-22.md)**
+**[December 23, 2026](reports/2026-12-23.md)**
 
-*Last updated: 2026-12-22 17:56 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-23 17:54 UTC · Generated daily at 6:05 AM EST*
 
 ```
-**Legible News — December 22, 2026**
 
----
-
-### Armed conflicts and attacks
-• Iran vows “painful revenge” after a U.S. strike killed three Iranians inside Iraq, escalating regional tensions (Guardian World)  
-• Donald Trump and Israeli General Gadi Eisenkot set to discuss Iran and regional security in a meeting highlighting coordinated pressure on Tehran (Bloomberg)  
-• U.S. Democrats call Defense Secretary Pete Hegseth to testify before Congress over the administration’s handling of the Iran conflict (Guardian World)  
-• Libya unity deal falters after 15 years of east-west division, derailed by an incendiary report undermining trust between factions (Guardian World)  
-• Ukrainian workshops converting armored vehicles into anti-drone “hedgehogs” showcase battlefield adaptation in the war with Russia (Le Monde)  
-• Ethiopian refugees who fled fighting ordered to leave school shelters in Kenya, deepening a humanitarian crisis (Guardian World)  
-
-### Politics and elections
-• Spain’s far-right Vox party agrees to support Alberto Núñez Feijóo for prime minister, potentially enabling a right-wing government (Bloomberg)  
-• Reform UK films Christmas advert in a village church despite a diocese warning against political use of the building (Guardian World)  
-• Lauren Boebert launches a Cameo account hours after resigning from Congress, monetizing her political celebrity (Guardian World)  
-• French ministers told to delay major spending commitments until after the 2027 presidential election, signaling fiscal caution (Le Monde)  
-• Ecologist politician Amine Kessaci endorses Raphaël Glucksmann for the 2027 French presidential race and leaves his party (Le Monde)  
-• Garry Kasparov claims Vladimir Putin favors Marine Le Pen and Jean-Luc Mélenchon as the 2027 French presidential finalists (Le Monde)  
-• EU publishes key legislative milestones for January 2027, including new digital and climate regulations (Government EU Newsroom)  
-• Australian MPs receive mobile alarms and de-escalation training after the alleged attack on independent MP Helen Haines (Guardian World)  
-• Former U.S. ambassador Victor Manuel Rocha agrees to be stripped of citizenship after admitting to spying for Cuba for decades (Guardian World)  
-
-### Business and economy
-• Bank of America CEO Brian Moynihan expects the new Congress to increase scrutiny of large banks (Bloom
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
