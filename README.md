@@ -8,9 +8,9 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[December 23, 2026](reports/2026-12-23.md)**
+**[December 24, 2026](reports/2026-12-24.md)**
 
-*Last updated: 2026-12-23 17:54 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-24 17:38 UTC · Generated daily at 6:05 AM EST*
 
 ```
 
