@@ -8,74 +8,55 @@ https://github.com/user-attachments/assets/6ee4bab6-bf8e-4a5a-9289-20d9037d2339.
 
 ## 📰 Latest Report
 
-**[December 30, 2026](reports/2026-12-30.md)**
+**[December 31, 2026](reports/2026-12-31.md)**
 
-*Last updated: 2026-12-30 23:15 UTC · Generated daily at 6:05 AM EST*
+*Last updated: 2026-12-31 18:35 UTC · Generated daily at 6:05 AM EST*
 
 ```
 **Legible News – Daily Report**  
-**31 December 2026**
+**January 1, 2027**
 
 ---
 
 ### Armed conflicts and attacks
-• **US launches airstrikes on Cuba; Cuban president vows never to surrender** – President Trump ordered strikes targeting purported Cuban weapons sites, calling them a “Shield of Americas” action. Cuban President Díaz-Canel denounced the attack as unjustified; Foreign Minister Bruno Rodríguez called a regional meeting “buying complicity.” World leaders condemned the action. Trump later said Marco Rubio held “extremely good talks” with unnamed Cuban officials. (*The Guardian*, *Bloomberg*, *Le Monde*)  
-• **Ukraine hit by massive Russian missile and drone barrage hours before New Year ceasefire** – Russia launched a large-scale attack across Ukraine, including the occupied Luhansk region, just before a 30-day truce brokered for 1 January took effect. Casualties reported. (*The Guardian*, *Le Monde*)  
-• **Russia touts new peace talks with Ukraine after Trump call** – The Kremlin announced a fresh round of negotiations in Abu Dhabi in January, saying President Putin “wants peace” following a phone call with President-elect Trump. (*Bloomberg*, *La Repubblica*)  
-• **Houthis claim attacks on Saudi ports, airport and power station** – Yemen’s Houthi movement said it struck multiple Saudi energy and transport facilities with drones and missiles, escalating Red Sea tensions. (*The Guardian*)  
-• **China nears completion of new military runway in disputed South China Sea** – Satellite imagery shows a 3,000-metre runway on Triton Island in the Paracels, enhancing PLA power projection in the contested waters. (*The Guardian*)  
-• **Israeli Arab lawmakers file FIFA complaint over racist chants at Beitar Jerusalem match** – MKs Ayman Odeh and Ahmad Tibi demanded sanctions after fans directed anti-Arab slurs during a 28 December fixture. (*The Guardian*)  
-• **Gaza ceasefire holds but fighting persists as Gadi Eisenkot assumes Israeli premiership** – The truce brokered in November remains formally in place, yet Israeli strikes and Hamas rocket fire continue sporadically. New PM Eisenkot pledged to secure hostage returns. (*Le Monde*)  
-• **Musician from Deftones side project reveals heart attack before Christmas** – Sergio Vega, bassist for Quicksand and former Deftones touring member, said he suffered a myocardial infarction on 23 December and is recovering. (*Vice News*)
+• Oil prices surge after reports Trump is weighing fresh strikes on Iran; Brent crude rises over 3% on supply fears ([Guardian](https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran))  
+• Ukraine faces new year with widespread power outages and renewed Russian attacks after Christmas ceasefire expires; grid operator warns of “difficult” weeks ahead ([Guardian](https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends))  
+• Yemen’s Houthi rebels claim responsibility for attacks on Saudi ports, an airport and a power station; Riyadh says interceptions prevented major damage ([Guardian](https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station))  
+• Cuban President Miguel Díaz-Canel vows never to “kneel before the empire” as U.S. urges Americans to consider leaving the island; tensions rise after reported U.S. airstrike ([Guardian](https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike), [Guardian](https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire))  
+• Chinese-made engines are powering a new wave of Russian drones used in Ukraine, Western analysts say; Beijing denies direct military support ([Guardian](https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine))  
+• Hungarian police arrest a man after a nine-year-old Roma girl is shot dead in what officials call a hate-crime investigation; case sparks outrage over anti-Roma violence ([Guardian](https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed))  
+• Palestinian-American detainee begins hunger strike in Israeli prison to protest administrative detention without charge; U.S. consular access requested ([Guardian](https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention))  
+• Greek cabinet ministers barred from testifying in trial over Predator spyware surveillance scandal; opposition calls it obstruction of justice ([Guardian](https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance))  
+• Former Australian senator Nick Minchin casts doubt on 9/11 attacks, saying there is “some dispute” about the Pentagon crash; remarks draw bipartisan condemnation ([Guardian](https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb))
 
 ---
 
 ### Disasters and accidents
-• **Atmospheric river slams California, causing widespread flooding and closing Yosemite** – A powerful storm dropped up to 300 mm of rain in 48 hours, flooding towns in the Central Valley and forcing Yosemite National Park’s indefinite closure. (*The Guardian*)  
-• **Storm Éric brings 110 km/h winds to France, disrupting New Year travel** – Météo-France issued orange alerts for 30 departments; SNCF cancelled dozens of trains across northern and western regions through 1 January. (*Le Monde*)  
-• **Met Office issues yellow snow and ice warning for Scotland on Hogmanay** – Up to 10 cm of snow expected on high ground; revellers urged to plan for travel disruption on New Year’s Eve. (*The Guardian*)  
-• **Sydney swelters at 41 °C before cool change brings “jacket weather” for New Year’s Eve** – Bureau of Meteorology forecast a southerly buster dropping temperatures 15 °C by evening. (*The Guardian*)  
-• **Global temperatures surge again as record El Niño intensifies** – WMO confirmed 2026 on track to be hottest year on record; Pacific warming driving extreme heat, floods and drought worldwide. (*The Guardian*)  
-• **Santos goalkeeper Diogenes and 11-month-old son die in boating accident off Brazil** – The 30-year-old former Neymar teammate’s vessel capsized near Guarujá; both bodies recovered. (*Le Monde*, *La Repubblica*)  
-• **Meta AI chief Yann LeCun apologises after calling humans “stupid” and using slur in social-media post** – LeCun deleted the remarks and acknowledged they were “unacceptable and offensive.” (*The Guardian*)
+• At least 65 people confirmed dead after avalanche buries village in Indian-administered Kashmir; heavy snowfall hampers rescue efforts ([Guardian](https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades), [Le Monde](https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html))  
+• Tour bus plunges off cliff in eastern Turkey, killing 23 tourists and injuring dozens; cause under investigation ([Guardian](https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed))  
+• Potentially catastrophic New Year’s storm threatens southern California with flooding, mudslides and heavy snow; evacuations ordered in burn-scar areas ([Guardian](https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year))  
+• Storm Eric prompts cold-health alerts across England and orange warnings for 63 French departments; high winds, snow and flood risk disrupt travel ([Guardian](https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office), [Le Monde](https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html))  
+• Global temperatures rise again as record-breaking El Niño event wreaks havoc across Pacific; 2026 on track to be hottest year on record ([Guardian](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific))
 
 ---
 
 ### Politics and elections
-• **UK employment rises by 400,000 in 2026; sick pay from day one introduced** – ONS data shows record 33.2 million in work; youth employment scheme and statutory sick-pay reform credited. (*GOV.UK*)  
-• **France adopts 2027 budget after Constitutional Council validation** – Council approved nearly all government text, giving France a ratified budget by 31 December for first time since 2024. (*Le Monde*)  
-• **Russia-Ukraine New Year truce begins; Abu Dhabi talks set for January** – Ceasefire took effect at 00:00 Kyiv time; both sides reported violations in final hours. (*Le Monde*, *Bloomberg*, *La Repubblica*)  
-• **Democrats outline priorities for 120th Congress** – Leadership pledged action on voting rights, climate, and healthcare affordability in first 100 days. (*Bloomberg*)  
-• **Australia’s arts sector warns AI copyright plan threatens creators** – Peak bodies criticised invite-only briefing on proposed opt-out model for AI training data. (*The Guardian*)  
-• **Lega Nord symbolic militant Elio Fagioli quits party, accusing Salvini of “abandoning the North”** – Long-time activist cites shift toward southern populism. (*La Repubblica*)  
-• **Italian democracy anxiety rises; citizens feel more distant from state** – La Repubblica/Censis poll shows 62 % distrust parliament, highest since 1994. (*La Repubblica*)  
-• **Trump designates Tulsa Race Massacre site as national monument** – 1921 Greenwood District becomes 430th US national monument; ceremony planned for 2027 centennial. (*The Guardian*)
+• Millions of UK households face “intolerable” rise in energy bills as price cap jumps 5% in January; charities warn of fuel-poverty crisis ([Guardian](https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap))  
+• After 30 years in power, South Africa’s ANC faces declining support ahead of 2029 election; polls show falling below 50% for first time ([Guardian](https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading))  
+• Key U.S. planning committee holds “special meeting” to advance Trump’s pet construction projects; critics cite conflicts of interest ([Guardian](https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting))  
+• Marine Le Pen still lacks bank loan to fund 2027 French presidential campaign; major banks cite reputational risk ([Le Monde](https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html))  
+• Emmanuel Macron delivers final New Year’s address of term, acknowledging “anxiety” but urging confidence in France’s future ([Le Monde](https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html))  
+• Turning Point USA cuts ties with Australian offshoot, saying it has “zero interest” in the country; local group vows to continue independently ([Guardian](https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb))  
+• Declassified cabinet papers reveal Howard government considered forcing Queensland to adopt daylight saving in 2006; plan abandoned after backlash ([Guardian](https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show))  
+• Italian democracy “uncertain,” citizens anxious and increasingly distant from state institutions, annual report finds ([La Repubblica](https://www.repubblica.it/politica/2026/12/30/news/democrazia_incerta_italiani_ansia_e_piu_lontani_dallo_stato-425836978/))
 
 ---
 
 ### Law and crime
-• **Woman tasered by police at 16 receives confidential Queensland settlement** – Now 28, she sued over 2014 school incident leaving permanent injuries; terms undisclosed. (*The Guardian*)  
-• **Man charged with murder of mother after body found in south London home** – Met Police arrested 32-year-old son; victim, 64, discovered on 29 December. (*The Guardian*)  
-• **Italian prosecutors open inquiries after death threats against student activist Nathanaël Combary** – High-school mobilisation figure received explicit threats; multiple investigations launched. (*Le Monde*)  
-• **Kanye West ordered to pay $440,000 for uncleared sample not used on album** – Federal jury ruled against West in copyright suit over 2022 track “Flowers.” (*Vice News*)
-
----
-
-### Business and economy
-• **Aldi UK Christmas takings flat despite record 65 million transactions** – Revenue unchanged year-on-year as shoppers traded down to cheaper items. (*The Guardian*)  
-• **NHS relies on private ambulance firms for millions of 999 responses** – FOI data shows private crews handled 1.4 million emergency calls in 2026, up 22 %. (*The Guardian*)  
-• **US health reforms threaten care access for millions, patients report skipping tests** – Le Monde investigation finds high deductibles and narrowed networks delaying treatment. (*Le Monde*)  
-• **LVMH and Hermès heir Nicolas Puech end legal battle over missing shares** – Both sides withdrew proceedings after confidential agreement. (*Le Monde*)  
-• **Sony to give PlayStation Plus members limited “Ghost of Yotei” access in January** – Standalone prologue chapter offered, not full game as many expected. (*Forbes*)  
-• **Study finds discrimination in gig economy: equal list prices yield unequal outcomes for minority workers** – PNAS audit experiment on major platform shows 18 % lower earnings for Black and Latino freelancers. (*PNAS*)  
-• **Route 66 receives historic designation ahead of 2026 centenary** – National Park Service listing unlocks preservation grants for the 3,940 km highway. (*The Guardian*)
-
----
-
-### International relations
-• **Cuban UN envoy condemns US strikes as “unjustified aggression”** – Ambassador Pedro Luis Pedroso Cuesta called for Security Council session; US veto expected. (*Bloomberg*)  
-• **UK Conservatives Badenoch and Farage criticised for silence on Cuba strikes** – Labour and Lib Dems demand condemnation; both leaders declined comment. (*The Guardian*)  
-• **Dune: Part Three cleared for China release despite Dalai Lama controversy** – Censors approved film after Villeneuve avoided Tibet references in promo tour. (*The Guardian
+• China accused of intensifying crackdown on unofficial Christian “house churches” in 2026; raids, arrests and forced closures reported nationwide ([Guardian](https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests))  
+• Atlanta rapper who released song “Thou Shall Not Murder” charged with murder in fatal shooting; lyrics cited in arrest warrant ([Vice](https://www.vice.com/en/article/atlanta-rapper-who-dropped-a-song-called-thou-shall-not-murder-is-now-facing-a-murder-charge/))  
+• French authorities suspend “France Titres” digital identity platform after new cyberattack; data breach under investigation by interior ministry ([Le Monde](https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html))  
+• Man detained in Strasbourg after shouting “Allahu akbar” in cathedral; no weapons found, mental health evaluation ordered ([Le Monde](https://www.lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun
 ```
 
 Browse all past reports in the [`reports/`](reports/) directory.
